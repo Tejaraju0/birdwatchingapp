@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Simple bird silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,2C11.5,2 11,2.19 10.59,2.59L2.59,10.59C1.8,11.37 1.8,12.63 2.5,13.41C3.37,14.2 4.63,14.2 5.41,13.41L7,11.83V19C7,20.1 7.9,21 9,21H15C16.1,21 17,20.1 17,19V11.83L18.59,13.41C19.37,14.2 20.63,14.2 21.41,13.41C22.2,12.63 22.2,11.37 21.41,10.59L13.41,2.59C13,2.19 12.5,2 12,2Z"/>
+
+</vector>

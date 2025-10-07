@@ -1,0 +1,15 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">BirdWatcher</string>
+    <string name="app_name_display">BIRD WATCHER</string>
+
+    <!-- Welcome Screen -->
+    <string name="tagline">Track. Observe. Conserve.</string>
+    <string name="welcome_button_text">Get Started</string>
+    <string name="welcome_button_alt">Enter App</string>
+    <string name="welcome_button_start">Start Watching</string>
+    <string name="version">Version 1.0.0</string>
+
+    <!-- Content Descriptions -->
+    <string name="app_logo">Bird Watcher App Logo</string>
+</resources>
